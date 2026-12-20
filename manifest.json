@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "cosmetics": [
+    {
+      "id": "fizzy",
+      "name": "Fizzy Cape",
+      "type": "cape",
+      "file": "capes/fizzy.png"
+    }
+  ]
+}
