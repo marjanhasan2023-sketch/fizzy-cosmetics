@@ -13,6 +13,7 @@
       "type": "cape",
       "file": "capes/fizzy_wave.png",
       "frameMs": 100
-    }
+    },
+    {"id": "yvnic", "name": "YVNIC", "type": "cape", "file": "capes/yvnic.png", "frameMs": 120}
   ]
 }
