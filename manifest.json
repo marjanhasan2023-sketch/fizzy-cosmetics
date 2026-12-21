@@ -6,6 +6,13 @@
       "name": "Fizzy Cape",
       "type": "cape",
       "file": "capes/fizzy.png"
+    },
+    {
+      "id": "fizzy_wave",
+      "name": "Fizzy Wave",
+      "type": "cape",
+      "file": "capes/fizzy_wave.png",
+      "frameMs": 100
     }
   ]
 }
